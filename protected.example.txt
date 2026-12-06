@@ -1,0 +1,1 @@
+# Worktree folders that hold shared node_modules and must never be deleted. Copy to protected.txt.

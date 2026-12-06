@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Agent Ops - Ticket pipeline</title>
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div id="app" class="app">
+  <aside class="side" aria-label="Tickets">
+    <div class="brand"><span class="brand-mark" id="brandMark"></span><span class="brand-name">Agent Ops</span></div>
+    <p class="side-title">Tickets</p>
+    <nav id="tickets" class="ticket-list"></nav>
+    <div class="side-foot" id="sideFoot"><span class="dot" id="footDot"></span><span id="footText">Connecting</span></div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <nav class="crumbs" aria-label="Breadcrumb"><span>Tickets</span><span class="sep" aria-hidden="true">/</span><strong id="crumb">...</strong></nav>
+      <span class="pill" id="livePill" role="status"><span class="dot"></span><span id="liveText">Connecting</span></span>
+    </header>
+    <div id="banner" class="banner" role="alert" hidden></div>
+    <main id="content" class="content" tabindex="-1"></main>
+  </div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

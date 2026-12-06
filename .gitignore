@@ -1,0 +1,12 @@
+lessons.jsonl
+node_modules/
+*.log
+protected.txt
+ignore-repos.txt
+brain/
+.claude/
+specs/
+
+# obsidian-second-brain: transient runtime files only (brain/ + pointer are committed).
+brain/.architect.log
+brain/.architect.lock/

@@ -1,0 +1,1 @@
+# Repos (owner/name) whose PRs cannot be read; cleanup skips them. Copy to ignore-repos.txt.
